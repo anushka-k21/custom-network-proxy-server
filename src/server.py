@@ -20,7 +20,6 @@ def load_config():
 def handle_client(client_socket, client_address):
     """
     Handle a single client connection.
-    For Day 1: just receive and print data.
     """
     print(f"[+] New connection from {client_address}")
 
